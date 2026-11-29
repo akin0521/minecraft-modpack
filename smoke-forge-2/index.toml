@@ -36,6 +36,11 @@ hash = "b6d8fef872aac09946c194edf3684b64af1a70e150f3703e380676e4f938c982"
 metafile = true
 
 [[files]]
+file = "mods/caramel-chat.pw.toml"
+hash = "4ae50c88d3b995e89ef167b4080bc05b5bd6bdb52c3f802807da3495bf291d50"
+metafile = true
+
+[[files]]
 file = "mods/carry-on.pw.toml"
 hash = "a613f5d2df911fea606968bbdb56eebfd05ac02ada846cf0d2e56e72345d9338"
 metafile = true
