@@ -44,6 +44,11 @@ hash = "b6d8fef872aac09946c194edf3684b64af1a70e150f3703e380676e4f938c982"
 metafile = true
 
 [[files]]
+file = "mods/caramel-chat.pw.toml"
+hash = "4ae50c88d3b995e89ef167b4080bc05b5bd6bdb52c3f802807da3495bf291d50"
+metafile = true
+
+[[files]]
 file = "mods/carry-on.pw.toml"
 hash = "a613f5d2df911fea606968bbdb56eebfd05ac02ada846cf0d2e56e72345d9338"
 metafile = true
@@ -59,8 +64,8 @@ hash = "f5cb29abad0f88ca25bf862f1e012acaeacccd3b7bca2790e8a8a6a3606ab1fc"
 metafile = true
 
 [[files]]
-file = "mods/chenjieconomy-0.4.2.jar"
-hash = "81f75be79efffd8749a131aef6b04f3792bc3de1851868576d96c6d4d26f678b"
+file = "mods/chenjieconomy-0.7.0.jar"
+hash = "8650fad159b97881ead5eb3f9f659a4ad285c02915b10ab8b0a8f263d6fd1be8"
 
 [[files]]
 file = "mods/citadel.pw.toml"
@@ -85,6 +90,11 @@ metafile = true
 [[files]]
 file = "mods/copycats.pw.toml"
 hash = "bc4c7fcbe7ac207a8cf408e754a02ffb61cc106a5445a6987a0924b45ce8b53b"
+metafile = true
+
+[[files]]
+file = "mods/cosmetic-armor-reworked.pw.toml"
+hash = "cfa8aa9c0437721dab2057c932c9cf8ec3d3a11f672040601305238d13df85e8"
 metafile = true
 
 [[files]]
