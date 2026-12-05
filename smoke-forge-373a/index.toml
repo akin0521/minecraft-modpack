@@ -122,6 +122,11 @@ hash = "4676c3139d385b20863deaf99494c4024ea7b8215e7bf7d82bbc8b7e318bb509"
 metafile = true
 
 [[files]]
+file = "mods/create-sifting.pw.toml"
+hash = "cc6fc949e8be879801537a682d4b3870461d66543806f0364e4f30791178e3df"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails.pw.toml"
 hash = "c13a9000148ee786906c815c6218fad32497e9b71853614d78a8ebff5077af76"
 metafile = true
