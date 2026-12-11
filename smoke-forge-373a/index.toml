@@ -117,6 +117,11 @@ hash = "e375074003b4af58201040e9dc62db995a3b4f0a0fa9b2c43887c96e1aff362c"
 metafile = true
 
 [[files]]
+file = "mods/create-power-loader.pw.toml"
+hash = "255864fc7aa8e28619e5ddbf9094623bfcc9d6caa260bc0cd3d32b39d45a532f"
+metafile = true
+
+[[files]]
 file = "mods/create-radars.pw.toml"
 hash = "4676c3139d385b20863deaf99494c4024ea7b8215e7bf7d82bbc8b7e318bb509"
 metafile = true
