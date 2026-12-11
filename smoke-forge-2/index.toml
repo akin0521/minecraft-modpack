@@ -56,8 +56,8 @@ hash = "f5cb29abad0f88ca25bf862f1e012acaeacccd3b7bca2790e8a8a6a3606ab1fc"
 metafile = true
 
 [[files]]
-file = "mods/chenjieconomy-0.7.1.jar"
-hash = "882eec0b0b7ae212f6ca6fed8a963ed652d3ff9141459384cb994d50716973af"
+file = "mods/chenjieconomy-0.7.3.jar"
+hash = "1eed3bd8d9f94d9c1ebe5305bd65c21a8d232b020459cdc88d07e50ea26339c4"
 
 [[files]]
 file = "mods/citadel.pw.toml"
@@ -107,6 +107,11 @@ metafile = true
 [[files]]
 file = "mods/create-radars.pw.toml"
 hash = "4676c3139d385b20863deaf99494c4024ea7b8215e7bf7d82bbc8b7e318bb509"
+metafile = true
+
+[[files]]
+file = "mods/create-sifting.pw.toml"
+hash = "cc6fc949e8be879801537a682d4b3870461d66543806f0364e4f30791178e3df"
 metafile = true
 
 [[files]]
@@ -286,6 +291,11 @@ metafile = true
 [[files]]
 file = "mods/mutant-monsters.pw.toml"
 hash = "2b8f42e2738eee168da78318c19249f78a546dd3f0a08084afcb7ddacc0144b4"
+metafile = true
+
+[[files]]
+file = "mods/polymorph.pw.toml"
+hash = "4ab869d8784f4ac318b5c92fa3d9e65f997352b8b57f34b409ca6f171637f0fe"
 metafile = true
 
 [[files]]
