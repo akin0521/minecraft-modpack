@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "MCWW3-INSTALL-KO.txt"
-hash = "eeede5f74b78bf0c0d679e2e279d936cc89422c6b54692c5c350bd3f8bdc415f"
+hash = "07420dc758d6d5cfc8bc493ddc77998c7cdb2c2c2c662b46a6eb994f8dd5dfaf"
 
 [[files]]
 file = "config/CustomNpcs.cfg"
