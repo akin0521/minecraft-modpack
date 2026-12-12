@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "MCWW3-INSTALL-KO.txt"
+hash = "eeede5f74b78bf0c0d679e2e279d936cc89422c6b54692c5c350bd3f8bdc415f"
+
+[[files]]
 file = "config/CustomNpcs.cfg"
 hash = "26a882068a885f70e87186572878b7a49550487d43ac2772cabd671ac70787c7"
 
@@ -159,6 +163,11 @@ metafile = true
 [[files]]
 file = "mods/daffasarsenal.pw.toml"
 hash = "33c6796e0063ddc705c8032546dafa2fd46753ceeaba6e9cde56612ffc72cc63"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "084a056c8eca61bdfcb53d7a9ae05693e27ea856256d783cd7757612df125ee5"
 metafile = true
 
 [[files]]
