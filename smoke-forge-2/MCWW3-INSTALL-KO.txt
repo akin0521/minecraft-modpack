@@ -1,8 +1,0 @@
-천지 테섭 McWW3 2.1-beta 설치
-
-최신 테섭 Prism ZIP을 새 인스턴스로 가져온 뒤 실행하세요.
-첫 실행 시 Packwiz가 Distant Horizons 3.3.3을 포함한 팩을 먼저 설치하고,
-McWW3 설치기가 공식 CDN에서 2.1-beta 번들을 직접 받아 해시를 확인한 뒤 설치합니다.
-이전 ZIP으로 가져온 인스턴스는 자동 설치 명령이 없으므로 최신 ZIP을 다시 가져와야 합니다.
-
-공식 다운로드: https://mcww3.com/download/2.1-beta
