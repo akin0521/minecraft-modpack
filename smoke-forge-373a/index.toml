@@ -9,6 +9,22 @@ file = "config/improvedmobs/client.toml"
 hash = "491db9a7ea3b2d14cb444da26d3894394f9ee0e2198cbc72684eb57103259c1b"
 
 [[files]]
+file = "licenses/chenjichat/ChenjiChat-1.2.2-chenji.1-sources.zip"
+hash = "8e47a4ba063bcfe944dfacaff2b55ad97b536be0b7dac6fd316d88df2362de99"
+
+[[files]]
+file = "licenses/chenjichat/README.md"
+hash = "745161f35d6e5c244382870a1d01bb3384271970661ca5fcf71f4511fbb8041c"
+
+[[files]]
+file = "licenses/chenjichat/SHA256SUMS"
+hash = "06df25e44397ab8d96025aa38db7fdadab3836af55bcc6862409ef2b6fc61c4b"
+
+[[files]]
+file = "mods/ChenjiChat-mc1.20.1-forge-1.2.2-chenji.1.jar"
+hash = "db057a949886ad65668a3b09866a4d2dd1a94c1dd73d12c3f752ee06753f59af"
+
+[[files]]
 file = "mods/alexs-caves.pw.toml"
 hash = "0cbc4b2c6b58b7a94f030ae84f18057e5dc78a17bad429f40b8884926a6ab233"
 metafile = true
