@@ -1,17 +1,31 @@
-# ChenjiChat 1.2.2-chenji.2 (Minecraft 1.20.1 Forge, client only)
+# ChenjiChat 1.2.2-chenji.3 (Minecraft 1.20.1 Forge, client only)
 
 Unofficial fork of LemonCaramel/caramelChat `08c4713ba549c038368d5d4e3df2270d08782d1e` (LGPL-3.0-or-later). The X11 source is from Korea-Minecraft-Forum/CocoaInput-lib `e6816a5aac4d84a989ed5282444194ccd51f185a` (MMPL_J), with ChenjiChat changes under the same license. Both licenses are included (`META-INF/LICENSE-ChenjiChat.txt`, `META-INF/LICENSE-CocoaInput.txt`).
 
-Release the JAR together with this version's full corresponding-source ZIP and SHA256SUMS on the same public download page. Do not install on a dedicated server, combine with upstream caramelChat (the internal Forge mod ID is shared), or run upstream publication workflows.
+Release the JAR together with this version's full corresponding-source ZIP and SHA256SUMS on the same public download page. Do not install on a dedicated server, combine with upstream caramelChat (the internal Forge mod ID is shared), report problems to the upstream project, or run upstream publication workflows.
 
-## 1.2.2-chenji.2 changes
-- **Linux X11/XWayland/Wayland Korean IME**:
-  - Updated `native-x11/libx11cocoainput.c` (`setlocale`/`XSetLocaleModifiers`, `XIMPreeditCallbacks|XIMStatusNothing` and `XIMStatusCallbacks` negotiation for Fcitx5/IBus, incremental `wchar_t` preedit buffer, `XmbResetIC` on unfocus).
-  - Removed `glfwSetKeyCallback(windowId, null)` corruption in `X11Controller` and pinned JNA callbacks.
-  - Added built-in pure-Java 2-Bulsik Korean Hangul fallback IME (`LinuxHangulIme`, toggle with Right-Alt / Hangul key / Shift+Space, live preedit & jamo backspace) that yields automatically whenever a native XIM/Wayland IME delivers preedit.
-- **macOS (`T` chat preedit visibility)**:
-  - Pinned Darwin JNA callbacks (`DarwinOperator`) against GC, tracked operators across `refreshInstance()` so `activeView` is never left `nil` on macOS 14+ (Sonoma/Sequoia), marshaled native callbacks onto the render thread, cleared stale marked text on chat focus, and allowed `ChatScreen` `EditBox` preedit immediately on open.
+## 1.2.2-chenji.3 changes
+- **macOS (preedit invisible while typing in chat):** `DarwinOperator` now keeps strong references to its three JNA callbacks (insert text, set marked text, character rect). Upstream passed capturing lambdas that JNA only holds weakly, so after a GC the native library's marked-text calls were dropped ("JNA: callback object has been garbage collected") while committed text still arrived through GLFW's char event. The rest of the 1.2.2-chenji.2 macOS changes were reverted to upstream (per-frame `ensureFocused`, `resetComposition` — the bundled dylib's `discardMarkedText` is a no-op —, operator tracking across `refreshInstance`, `EditBox` IME-editable override, `onValueChange` guard, formatter changes). Windows and macOS behave like upstream apart from the callback references.
+- **Linux built-in 2-beolsik fallback (`LinuxHangulIme`):**
+  - Default toggle is only the dedicated 한/영 key: X11 keycode 130 (`<HNGL>`, evdev `KEY_HANGEUL` 122 + 8, reported by GLFW as `GLFW_KEY_UNKNOWN`) or, on X11, any key whose keysym in the active XKB group is `Hangul` (e.g. Right Alt with the `kr` layout); Wayland evdev code 122. Right Alt and Shift+Space no longer toggle by default, so AltGr and Space are never consumed. Opt-in via `config/chenjichat.properties` (`linuxFallbackToggle=hangul,ralt`, `shift+space`, `key:<n>`, `scancode:<n>`, `none`).
+  - Any key or character that is not a composed jamo commits the syllable first (keypad, ISO `<>`, dead keys, native commits: `가`+keypad `1` → `가1`).
+  - Yields to the native input method only when it delivers a real preedit (X11 draw / Wayland preedit callback), committing the fallback syllable first; re-armed on text-field focus change. Characters ≥ U+1100 no longer disable the fallback.
+  - Language indicator only while the fallback is in use (`한` / `En`); nothing is shown for ibus/fcitx.
+  - One gray chat line the first time chat opens in a session explains the toggle key.
+- **X11 native library:** `initialize` returns 1 when the XIM preedit-callback context is installed and 0 otherwise; Java only calls `set_focus` when it is active.
+- Version 1.2.2-chenji.3; `mods.toml` no longer points at the upstream issue tracker or homepage.
+- The chat version mark reads "ChenjiChat v…" and its tooltip says this is an unofficial caramelChat fork for the Chenji server (it no longer claims Modrinth-only distribution).
 
-Build from source on Linux x86_64 with GCC, X11 headers, and JDK 17:
-1. Compile `common/src/main/resources/native/libx11cocoainput.so` from `native-x11/libx11cocoainput.c` and `native-x11/logger.c`.
-2. Run `./gradlew :forge:remapJar` to produce `forge/build/libs/ChenjiChat-mc1.20.1-forge-1.2.2-chenji.2.jar`.
+## 1.2.2-chenji.2 (previous)
+Linux X11/XWayland/Wayland XIM fixes (locale, preedit/status callback negotiation, incremental preedit buffer, `XmbResetIC` on unfocus, no `glfwSetKeyCallback(null)`), first version of the built-in fallback IME, macOS chat focus changes (mostly reverted in chenji.3).
+
+## Build from source (Linux x86_64, GCC, JDK 17)
+1. X11 headers: Ubuntu `libx11-dev 2:1.8.7-1ubuntu0.1` and `x11proto-dev 2023.2-1` (`dpkg-deb -x` into `$INC_ROOT` if not installed), then
+   `gcc -std=gnu11 -O2 -fPIC -shared -Wl,-z,relro,-z,now,-z,defs -isystem $INC_ROOT/usr/include native-x11/libx11cocoainput.c native-x11/logger.c -l:libX11.so.6 -o common/src/main/resources/native/libx11cocoainput.so`
+2. `./gradlew :forge:remapJar` produces `forge/build/libs/ChenjiChat-mc1.20.1-forge-1.2.2-chenji.3.jar`.
+
+## Tests
+- Fallback IME (no Minecraft needed):
+  `javac -encoding UTF-8 --release 17 -cp lwjgl-glfw-3.3.1.jar -d out common/src/main/java/moe/caramel/chat/driver/KeyboardStatus.java common/src/main/java/moe/caramel/chat/driver/arch/linux/LinuxHangulIme.java common/src/test/java/moe/caramel/chat/driver/arch/linux/LinuxHangulImeTest.java && java -cp out moe.caramel.chat.driver.arch.linux.LinuxHangulImeTest`
+- Native library without a preedit-capable IM: `xvfb-run -a python3 native-x11/test_fallback.py <so>` (and with a second argument for the no-GLFW-IC case).
+- Native library with real IBus Hangul: run `native-x11/test_ibus_hangul.py <libglfw.so> <so>` inside Xvfb with `XMODIFIERS=@im=ibus`, a UTF-8 locale IBus registers (e.g. `en_US.UTF-8`, not `C.UTF-8`), and `ibus-daemon --xim` started and registered in `XIM_SERVERS` first.
