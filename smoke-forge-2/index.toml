@@ -569,3 +569,18 @@ metafile = true
 file = "mods/yacl.pw.toml"
 hash = "f3b3d035b89519faccc4ddd8b0b4407ce96c0eb49068fe50a445d43a3baa8bea"
 metafile = true
+
+[[files]]
+file = "vettura/packs/kawasaki_zx6r-1.0.1.pw.toml"
+hash = "be0d9867c9c6b6bc8d92d2ac53c5890743af0b5984cfb89026366ea30e7bf5a8"
+metafile = true
+
+[[files]]
+file = "vettura/packs/nissan_gtr-1.0.1.pw.toml"
+hash = "9597a8df02673f54b1d8d66f05a766e2fb134a9c149123f691b23902256fc850"
+metafile = true
+
+[[files]]
+file = "vettura/packs/toyota_fj40-1.0.3.pw.toml"
+hash = "751fea85b13649a397e60dfd0b2f665e554f68e9c86dda3ec9e7e7bd5f2318be"
+metafile = true

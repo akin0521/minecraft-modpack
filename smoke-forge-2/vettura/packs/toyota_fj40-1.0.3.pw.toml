@@ -1,0 +1,8 @@
+name = "toyota_fj40-1.0.3"
+filename = "toyota_fj40-1.0.3.zip"
+side = "both"
+
+[download]
+url = "https://vettura.staticgrove.net/downloads/packs/toyota_fj40-1.0.3.zip"
+hash-format = "sha256"
+hash = "3c8cb695af046574417fbd2e2463ea8bfa3d4193500eaf62563309753d8b03aa"

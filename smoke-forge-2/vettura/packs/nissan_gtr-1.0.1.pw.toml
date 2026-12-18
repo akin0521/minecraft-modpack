@@ -1,0 +1,8 @@
+name = "nissan_gtr-1.0.1"
+filename = "nissan_gtr-1.0.1.zip"
+side = "both"
+
+[download]
+url = "https://vettura.staticgrove.net/downloads/packs/nissan_gtr-1.0.1.zip"
+hash-format = "sha256"
+hash = "6f588272054ac778cd10ec762cbfcd52497bf95e448cdf97363fb1f56551526e"

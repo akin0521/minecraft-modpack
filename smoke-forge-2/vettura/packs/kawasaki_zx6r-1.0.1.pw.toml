@@ -1,0 +1,8 @@
+name = "kawasaki_zx6r-1.0.1"
+filename = "kawasaki_zx6r-1.0.1.zip"
+side = "both"
+
+[download]
+url = "https://vettura.staticgrove.net/downloads/packs/kawasaki_zx6r-1.0.1.zip"
+hash-format = "sha256"
+hash = "9c74c9d9348637afa690dc02031424fc7a81587f2b74864c33c90c73e771fbc4"
