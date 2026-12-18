@@ -3,11 +3,6 @@ filename = "vettura-10130451.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "6349c542e9179c754a144ec929996251a3a14f45"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 10130451
-project-id = 1784558
+url = "https://cursemaven.com/curse/maven/vettura-1784558/10130451/vettura-1784558-10130451.jar"
+hash-format = "sha256"
+hash = "981a2d9b6009ba8013d1212135a0e85191410e2bf4c9d1be78c3e52ed414dbe3"

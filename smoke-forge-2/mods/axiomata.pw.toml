@@ -4,10 +4,5 @@ side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/VHAvNpmA/versions/5T8ZY02e/axiomata-forge-0.1.0-beta.10%2B1.20.1.jar"
-hash-format = "sha512"
-hash = "564d492d070fa168925996816358e19ccf10fa7b33a009d2cef22ed1e5c6f6a9f5439c501b2e653815bfcdf9f11ad7b972d436a5beb58b971a54809355f75774"
-
-[update]
-[update.modrinth]
-mod-id = "VHAvNpmA"
-version = "5T8ZY02e"
+hash-format = "sha256"
+hash = "2c319d18814d14e7a19f88ad6c89cd3bb57c0a9affbe232af054d011af7021f2"

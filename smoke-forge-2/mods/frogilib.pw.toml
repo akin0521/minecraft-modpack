@@ -3,11 +3,6 @@ filename = "frogilib-9456203.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "2600b458408c11eb182529fff9be73cae8ca5e44"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 9456203
-project-id = 1543125
+url = "https://cursemaven.com/curse/maven/frogilib-1543125/9456203/frogilib-1543125-9456203.jar"
+hash-format = "sha256"
+hash = "3f2a87b00b2208ef9bc3f8d6d3d1427716327f1122bcbb383728c1c9f0025d82"

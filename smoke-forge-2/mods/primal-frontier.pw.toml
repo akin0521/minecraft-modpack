@@ -3,11 +3,6 @@ filename = "primal-frontier-8937474.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "9e70331b2565f9bf6048a2ee812b2f0af7fb9dd1"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8937474
-project-id = 1630970
+url = "https://cursemaven.com/curse/maven/primal-frontier-1630970/8937474/primal-frontier-1630970-8937474.jar"
+hash-format = "sha256"
+hash = "94f9ac0f1945112533f91b361f075e350b47595620281bf57f439e654ea272d8"

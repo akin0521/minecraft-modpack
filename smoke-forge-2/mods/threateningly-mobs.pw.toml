@@ -3,11 +3,6 @@ filename = "threateningly-mobs-8141947.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "b2f09dd8d11e5caa393b34f778c55f65a51eb965"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8141947
-project-id = 1280678
+url = "https://cursemaven.com/curse/maven/threateningly-mobs-1280678/8141947/threateningly-mobs-1280678-8141947.jar"
+hash-format = "sha256"
+hash = "c67640d6c41f24a28d0b2d2a48dd6014b24242ef1b1e4d6fda349d48df48c5a6"

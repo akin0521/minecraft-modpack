@@ -3,11 +3,6 @@ filename = "undead-party-10134297.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "45b178d9ef57fbcfe138f3b2df0958fe5b390cb4"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 10134297
-project-id = 1750915
+url = "https://cursemaven.com/curse/maven/undead-party-1750915/10134297/undead-party-1750915-10134297.jar"
+hash-format = "sha256"
+hash = "4312a85c546e4b812b00e439e4eccbb47a1195eeb6d5fdd6929d0bdad3c868c8"

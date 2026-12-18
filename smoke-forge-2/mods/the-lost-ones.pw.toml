@@ -3,11 +3,6 @@ filename = "the-lost-ones-9084808.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "386e50af836c4ba6aea0f397534fa1d1f25d1ff9"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 9084808
-project-id = 1717145
+url = "https://cursemaven.com/curse/maven/the-lost-ones-1717145/9084808/the-lost-ones-1717145-9084808.jar"
+hash-format = "sha256"
+hash = "4b957080fe990f754298c869a56f0c88a747502af8d598b37ba2901783573b50"

@@ -3,11 +3,6 @@ filename = "bossesrise-8123166.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "f27671c93f058053a599e0f2c99ad78e912ecf44"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8123166
-project-id = 1314084
+url = "https://cursemaven.com/curse/maven/bossesrise-1314084/8123166/bossesrise-1314084-8123166.jar"
+hash-format = "sha256"
+hash = "8c61087aa483f90861451682519582e03fa76e773d855e35180a8ed3428938bc"

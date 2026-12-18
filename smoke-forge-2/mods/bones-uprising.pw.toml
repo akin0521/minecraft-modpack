@@ -3,11 +3,6 @@ filename = "bones-uprising-9456212.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "4d1a5c33b92dcefc7adee21f8a3624a835a2f4c4"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 9456212
-project-id = 1777071
+url = "https://cursemaven.com/curse/maven/bones-uprising-1777071/9456212/bones-uprising-1777071-9456212.jar"
+hash-format = "sha256"
+hash = "df497900aac0f3eccb9c69fd112a271b49e563ba68910fc7bf6fd563d4c620b0"

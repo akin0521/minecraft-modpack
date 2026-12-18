@@ -3,11 +3,6 @@ filename = "survival-instinct-7357198.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "a2dbab6aded299d7304ee93634ec38dd08df059b"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 7357198
-project-id = 1242915
+url = "https://mediafilez.forgecdn.net/files/7357/198/survival_instinct-1.0.2-forge-1.20.1.jar"
+hash-format = "sha256"
+hash = "9f73d8ec5fcf6bb6641f46c0484c63dbfc4ed883c73f7dbbad38de8fcc753e62"

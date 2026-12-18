@@ -3,11 +3,6 @@ filename = "caps-awim-tactical-gear-9839907.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "a8ccc189a8956b25f3628ee480d06e908c2b8e73"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 9839907
-project-id = 1398854
+url = "https://cursemaven.com/curse/maven/caps-awim-tactical-gear-1398854/9839907/caps-awim-tactical-gear-1398854-9839907.jar"
+hash-format = "sha256"
+hash = "bb6a10153f22ad3b8e4a69a804c066d1bbd84f45aea9b01ae61aec0c26c3bf50"
