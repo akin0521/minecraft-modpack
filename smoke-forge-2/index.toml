@@ -9,20 +9,20 @@ file = "config/improvedmobs/client.toml"
 hash = "491db9a7ea3b2d14cb444da26d3894394f9ee0e2198cbc72684eb57103259c1b"
 
 [[files]]
-file = "licenses/chenjichat/ChenjiChat-1.2.2-chenji.3-sources.zip"
-hash = "66a01d107538127f58e286581a932f7d5b1137e1785878e3258e8fcaa62ef8c3"
+file = "licenses/chenjichat/ChenjiChat-1.2.2-chenji.4-sources.zip"
+hash = "dba9bba947bd82a6744bfb73256804b788f03189ab98d40f973a38a3276209c4"
 
 [[files]]
 file = "licenses/chenjichat/README.md"
-hash = "82c2bed2aeb38952f700df69d9a2565fc41d6705b38cf20b4e999e2a91811a0b"
+hash = "c607f43c747594e236bad48355192f78946b533e7eb470d5f713b555af8ea952"
 
 [[files]]
 file = "licenses/chenjichat/SHA256SUMS"
-hash = "b8ef31d2bee0a54891913904952cd3afe87cc1f1eb1fa315348772417f234f63"
+hash = "d8b7cd1a4e3099b8d24f62dc16462c432a55d0be134258880a38b5d59f58f638"
 
 [[files]]
-file = "mods/ChenjiChat-mc1.20.1-forge-1.2.2-chenji.3.jar"
-hash = "d06d4af90a949ca80143963f014d4c4be170a27a00c85c8cb9188f8978efe008"
+file = "mods/ChenjiChat-mc1.20.1-forge-1.2.2-chenji.4.jar"
+hash = "426ebf197c2476fa5543e44f41a79699190830a531ad65c34826e4420a7b869a"
 
 [[files]]
 file = "mods/alexs-caves.pw.toml"
