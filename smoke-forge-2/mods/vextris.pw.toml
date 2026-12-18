@@ -1,0 +1,13 @@
+name = "vextris"
+filename = "vextris-9983813.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9fe9dab99ef3ee4e2353b2cea07abdf2fdd2aaaf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9983813
+project-id = 1738149

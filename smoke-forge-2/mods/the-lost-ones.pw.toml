@@ -1,0 +1,13 @@
+name = "the-lost-ones"
+filename = "the-lost-ones-9084808.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "386e50af836c4ba6aea0f397534fa1d1f25d1ff9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9084808
+project-id = 1717145

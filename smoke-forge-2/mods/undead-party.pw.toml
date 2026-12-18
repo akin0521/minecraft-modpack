@@ -1,0 +1,13 @@
+name = "undead-party"
+filename = "undead-party-10134297.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "45b178d9ef57fbcfe138f3b2df0958fe5b390cb4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10134297
+project-id = 1750915

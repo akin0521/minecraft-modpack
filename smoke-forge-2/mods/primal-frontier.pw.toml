@@ -1,0 +1,13 @@
+name = "primal-frontier"
+filename = "primal-frontier-8937474.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9e70331b2565f9bf6048a2ee812b2f0af7fb9dd1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8937474
+project-id = 1630970

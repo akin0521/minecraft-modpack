@@ -1,0 +1,13 @@
+name = "elder-bosses"
+filename = "elder-bosses-10265286.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a5883584fd0eb42bbf46054c9f71b72684517034"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10265286
+project-id = 1759189

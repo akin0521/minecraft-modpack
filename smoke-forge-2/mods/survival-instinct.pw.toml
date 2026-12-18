@@ -1,0 +1,13 @@
+name = "survival-instinct"
+filename = "survival-instinct-7357198.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a2dbab6aded299d7304ee93634ec38dd08df059b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7357198
+project-id = 1242915

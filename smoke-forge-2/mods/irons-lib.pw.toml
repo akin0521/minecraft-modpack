@@ -1,0 +1,13 @@
+name = "irons-lib"
+filename = "irons-lib-10346675.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "377824e9f0c6ee3085ed616841176e6f9c2fbe6b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10346675
+project-id = 1492763
