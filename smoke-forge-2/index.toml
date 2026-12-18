@@ -75,6 +75,11 @@ hash = "b6d8fef872aac09946c194edf3684b64af1a70e150f3703e380676e4f938c982"
 metafile = true
 
 [[files]]
+file = "mods/caelus.pw.toml"
+hash = "1a969d18013f34d818060c6a52f6f4b20692224741e0c2bb88389a63a41fda01"
+metafile = true
+
+[[files]]
 file = "mods/caps-awim-tactical-gear.pw.toml"
 hash = "2838d7833f205bcd56d7b3e90153e914aadd857122908b5f3117214bcd19eaf4"
 metafile = true
@@ -213,6 +218,11 @@ hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
 metafile = true
 
 [[files]]
+file = "mods/enigmatic-legacy.pw.toml"
+hash = "2c8e73d0a8911f07f53425dfdf706a6fe75dcebc2e4231ae07935144aa8a1099"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "c83385838fbf5cdd40684e5f6d4b7bcc2126de4abca229a60b7063e57a5a4615"
 metafile = true
@@ -255,6 +265,11 @@ metafile = true
 [[files]]
 file = "mods/ftb-library-forge.pw.toml"
 hash = "efa75ee4aae90dea11316b6e61aecaf9433eeb3d0821f78b4eca41acbbd73e8f"
+metafile = true
+
+[[files]]
+file = "mods/functional-storage.pw.toml"
+hash = "d8437839214886750499b98f8d4e3f511a9ed4bc2151649db1042e0178e280f6"
 metafile = true
 
 [[files]]
@@ -338,6 +353,11 @@ hash = "70a4ecd9d0c04ad20aeb976c1ee28933ce48a0a1f43df42deafaeb2ad7235297"
 metafile = true
 
 [[files]]
+file = "mods/l-enders-cataclysm.pw.toml"
+hash = "5399b925246b0b486234affc4bd20e99afa316d2613a2444b3dd4392d2832615"
+metafile = true
+
+[[files]]
 file = "mods/lets-do-bakery-farmcharm-compat.pw.toml"
 hash = "ee9414dab42439269380159db091cde2e74a82222dafff660f34597f877b894a"
 metafile = true
@@ -345,6 +365,11 @@ metafile = true
 [[files]]
 file = "mods/lets-do-farm-charm.pw.toml"
 hash = "b684e31e68e4f0fe7a418afbdc2318a044d208ffdd9b19ea9d4f0ab918536efd"
+metafile = true
+
+[[files]]
+file = "mods/lionfish-api.pw.toml"
+hash = "492895b9b82fd1fb227ff969b6656c2b34e6aea80040e8b1e0abf494b7def9b6"
 metafile = true
 
 [[files]]
@@ -393,6 +418,11 @@ metafile = true
 [[files]]
 file = "mods/mutant-monsters.pw.toml"
 hash = "2b8f42e2738eee168da78318c19249f78a546dd3f0a08084afcb7ddacc0144b4"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "1f3d0517f63ce2c229fae429dd45f3bd7b2077a26a5bee0b7b8dacbe906bc80f"
 metafile = true
 
 [[files]]
@@ -511,6 +541,11 @@ hash = "ec01877502be860bb7535da62db79d2c0a86e8d0090f00004ce617130a03f00d"
 metafile = true
 
 [[files]]
+file = "mods/the-twilight-forest.pw.toml"
+hash = "d1f859de9867b7433305aef1631aa22a436a4c3924474a21c0a22ab5f2093c04"
+metafile = true
+
+[[files]]
 file = "mods/thermal-expansion.pw.toml"
 hash = "21ef66049ba994e620e34e2fab8e99ca27ceef5882f76dbd6c31afed66de89c4"
 metafile = true
@@ -533,6 +568,11 @@ metafile = true
 [[files]]
 file = "mods/timeless-and-classics-zero.pw.toml"
 hash = "bfeb4058359a1b8e48531e0f880399d98ef3f1a55aa228c97725b3cc371b71e8"
+metafile = true
+
+[[files]]
+file = "mods/titanium.pw.toml"
+hash = "83c0851d5abd9db0d71cc80eaeccab0a2c43dc086bbca60aca4aa0e6ab276889"
 metafile = true
 
 [[files]]
