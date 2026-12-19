@@ -45,6 +45,10 @@ file = "mods/ChenjiMob-1.0.0.jar"
 hash = "2509301361effe708b82aba0f5102687886a4b6cdb1527332f7a17e2c090755b"
 
 [[files]]
+file = "mods/ChenjiTabs-1.0.0.jar"
+hash = "35fe12df7455b15d41f84eb3af453e1da20e2206a7dceb47b57d269d18f52628"
+
+[[files]]
 file = "mods/ChenjiWeapons-1.0.0.jar"
 hash = "07bad88d5ee31ed518c8cb73e8575ecfb8f2b7d78410dcc0030d8a153937d35c"
 
