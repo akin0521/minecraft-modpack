@@ -21,8 +21,32 @@ file = "licenses/chenjichat/SHA256SUMS"
 hash = "d8b7cd1a4e3099b8d24f62dc16462c432a55d0be134258880a38b5d59f58f638"
 
 [[files]]
+file = "mods/ChenjiBiome-1.0.0.jar"
+hash = "b87019cab70fa5371827561fd2cfa9d45ee17e5bfd9aa97853f94ea9a4a64d14"
+
+[[files]]
 file = "mods/ChenjiChat-mc1.20.1-forge-1.2.2-chenji.4.jar"
 hash = "426ebf197c2476fa5543e44f41a79699190830a531ad65c34826e4420a7b869a"
+
+[[files]]
+file = "mods/ChenjiItem-1.0.0.jar"
+hash = "257383708879d0e59f64f8947814a947d56deb6d4135b73c643461f1cf4e3e3a"
+
+[[files]]
+file = "mods/ChenjiKorean-1.0.0.jar"
+hash = "17872a4d9cf7707783a880aea1a999700686c0c1dfc1a99d62e80e3efdd89faf"
+
+[[files]]
+file = "mods/ChenjiMagic-1.0.0.jar"
+hash = "555464035b9daa7e99b947e23eca1ad15ae4b7349fe76117762c6f6027abf815"
+
+[[files]]
+file = "mods/ChenjiMob-1.0.0.jar"
+hash = "2509301361effe708b82aba0f5102687886a4b6cdb1527332f7a17e2c090755b"
+
+[[files]]
+file = "mods/ChenjiWeapons-1.0.0.jar"
+hash = "07bad88d5ee31ed518c8cb73e8575ecfb8f2b7d78410dcc0030d8a153937d35c"
 
 [[files]]
 file = "mods/alexs-caves.pw.toml"
@@ -52,11 +76,6 @@ metafile = true
 [[files]]
 file = "mods/axiomata.pw.toml"
 hash = "22544e7f96435d3cf072b507e82577ca9a13235ede2dcb8573469a2cfcef11fe"
-metafile = true
-
-[[files]]
-file = "mods/bones-uprising.pw.toml"
-hash = "765c363aa7b982fcf3795f53b01ed3728f62468e6f9584c354e24a27f1c96818"
 metafile = true
 
 [[files]]
@@ -265,11 +284,6 @@ metafile = true
 [[files]]
 file = "mods/ftb-library-forge.pw.toml"
 hash = "efa75ee4aae90dea11316b6e61aecaf9433eeb3d0821f78b4eca41acbbd73e8f"
-metafile = true
-
-[[files]]
-file = "mods/functional-storage.pw.toml"
-hash = "d8437839214886750499b98f8d4e3f511a9ed4bc2151649db1042e0178e280f6"
 metafile = true
 
 [[files]]
@@ -536,11 +550,6 @@ hash = "25ac4e21c8f32b8bc174037bb4a6b4e9ca7b03018de859596113022de4906036"
 metafile = true
 
 [[files]]
-file = "mods/the-lost-ones.pw.toml"
-hash = "981eb56d6eaa9a20bb6693ac385e3d6e8c3aaa0ba6a1cb19a3d211d549c06e71"
-metafile = true
-
-[[files]]
 file = "mods/the-twilight-forest.pw.toml"
 hash = "d1f859de9867b7433305aef1631aa22a436a4c3924474a21c0a22ab5f2093c04"
 metafile = true
@@ -558,11 +567,6 @@ metafile = true
 [[files]]
 file = "mods/thermal-innovation.pw.toml"
 hash = "9d3caee351b004fa5fece4e3b434b55181e453f51e49f46b67a71b063928a8e2"
-metafile = true
-
-[[files]]
-file = "mods/threateningly-mobs.pw.toml"
-hash = "0cdf4dd788cb624400495017eeb36c4dc3c90df6cc4228f410c4ef1be0a31584"
 metafile = true
 
 [[files]]
