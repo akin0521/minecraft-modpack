@@ -262,7 +262,7 @@ metafile = true
 
 [[files]]
 file = "mods/fire-flight.pw.toml"
-hash = "3726e66c2ab33719053922ed5efa86ae59ac982078c4c83f4440b4ba435ef6a3"
+hash = "7a929e88ce21e44ee0f10f2e3ab025804e0bdcedd2a864cbbdc64a0c52a92b48"
 metafile = true
 
 [[files]]
