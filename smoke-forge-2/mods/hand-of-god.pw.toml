@@ -3,6 +3,11 @@ filename = "hand-of-god-9436772.jar"
 side = "both"
 
 [download]
-url = "https://cursemaven.com/curse/maven/hand-of-god-1783749/9436772/hand-of-god-1783749-9436772.jar"
-hash-format = "sha256"
-hash = "06789b2cd9dc153b8af37aa7d6ae6480e1ffe7530706f9c8c623a313a0e26d3d"
+hash-format = "sha1"
+hash = "258a30400c3a34c19a7d86e06bfc7dd74db8b974"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9436772
+project-id = 1783749

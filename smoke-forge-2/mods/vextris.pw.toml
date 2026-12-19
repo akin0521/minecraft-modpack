@@ -3,6 +3,11 @@ filename = "vextris-9983813.jar"
 side = "both"
 
 [download]
-url = "https://cursemaven.com/curse/maven/vextris-1738149/9983813/vextris-1738149-9983813.jar"
-hash-format = "sha256"
-hash = "b552460db1ed7b98cb18ba047eadd740c1327548ad26aeded15c7f3032893612"
+hash-format = "sha1"
+hash = "9fe9dab99ef3ee4e2353b2cea07abdf2fdd2aaaf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9983813
+project-id = 1738149

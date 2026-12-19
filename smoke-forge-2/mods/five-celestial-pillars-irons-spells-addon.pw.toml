@@ -3,6 +3,11 @@ filename = "five-celestial-pillars-irons-spells-addon-10271099.jar"
 side = "both"
 
 [download]
-url = "https://cursemaven.com/curse/maven/five-celestial-pillars-irons-spells-addon-1777810/10271099/five-celestial-pillars-irons-spells-addon-1777810-10271099.jar"
-hash-format = "sha256"
-hash = "04586905f8917d50f8bc45c009207b972337bfe07a78e24e36d71196dd93e181"
+hash-format = "sha1"
+hash = "a8dcb239c59521ec9bee11641e17e56c0b5ef110"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10271099
+project-id = 1777810

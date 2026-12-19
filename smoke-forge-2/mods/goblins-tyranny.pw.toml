@@ -3,6 +3,11 @@ filename = "goblins-tyranny-5651594.jar"
 side = "both"
 
 [download]
-url = "https://cursemaven.com/curse/maven/goblins-tyranny-1020500/5651594/goblins-tyranny-1020500-5651594.jar"
-hash-format = "sha256"
-hash = "aa9d337c58a0bfeb0378ab205fb2c70c82a84c85a6e21e5c5c56ee025ec48174"
+hash-format = "sha1"
+hash = "84a87d207f626b1a76182d706249bc2dd36f617d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5651594
+project-id = 1020500

@@ -3,6 +3,11 @@ filename = "elder-bosses-10265286.jar"
 side = "both"
 
 [download]
-url = "https://cursemaven.com/curse/maven/elder-bosses-1759189/10265286/elder-bosses-1759189-10265286.jar"
-hash-format = "sha256"
-hash = "5d2db43fdacd6c6514f421582f2b21b42e824f358391dc535ee475cc7aee16da"
+hash-format = "sha1"
+hash = "a5883584fd0eb42bbf46054c9f71b72684517034"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10265286
+project-id = 1759189

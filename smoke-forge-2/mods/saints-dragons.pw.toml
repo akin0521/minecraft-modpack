@@ -3,6 +3,11 @@ filename = "saints-dragons-9076919.jar"
 side = "both"
 
 [download]
-url = "https://cursemaven.com/curse/maven/saints-dragons-1358098/9076919/saints-dragons-1358098-9076919.jar"
-hash-format = "sha256"
-hash = "289f353515928b888dda0eebd2a67da0c0ebaacdd317f5f27b1548ea7ba9fdd5"
+hash-format = "sha1"
+hash = "b77b6c44a7e836d3837aa0ab5d485f666b7648d3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9076919
+project-id = 1358098

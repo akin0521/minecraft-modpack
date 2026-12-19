@@ -3,6 +3,11 @@ filename = "god-wand-10380941.jar"
 side = "both"
 
 [download]
-url = "https://cursemaven.com/curse/maven/god-wand-1760928/10380941/god-wand-1760928-10380941.jar"
-hash-format = "sha256"
-hash = "a32571e9f532031460de46a47c324b03a014fe96e92b3934a76f5c6216074be2"
+hash-format = "sha1"
+hash = "dc2df927cac53d6594ee3742da48c175013fc55a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10380941
+project-id = 1760928

@@ -3,6 +3,11 @@ filename = "irons-lib-10346675.jar"
 side = "both"
 
 [download]
-url = "https://cursemaven.com/curse/maven/irons-lib-1492763/10346675/irons-lib-1492763-10346675.jar"
-hash-format = "sha256"
-hash = "7b2e15ab14e7b17a45ed77600ff2cede5c132f00c1cddc1a46368f7b17043968"
+hash-format = "sha1"
+hash = "377824e9f0c6ee3085ed616841176e6f9c2fbe6b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10346675
+project-id = 1492763

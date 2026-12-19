@@ -3,6 +3,11 @@ filename = "siegeworks-9501503.jar"
 side = "both"
 
 [download]
-url = "https://cursemaven.com/curse/maven/siegeworks-1713906/9501503/siegeworks-1713906-9501503.jar"
-hash-format = "sha256"
-hash = "a28c86bfc4082172a2c1fa15c87c682c58b3b17051924d66fb95ed399284d0d5"
+hash-format = "sha1"
+hash = "019a785af9e0a17daab29aab1aecc68c463127ef"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9501503
+project-id = 1713906
