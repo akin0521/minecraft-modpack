@@ -30,7 +30,7 @@ hash = "426ebf197c2476fa5543e44f41a79699190830a531ad65c34826e4420a7b869a"
 
 [[files]]
 file = "mods/ChenjiItem-1.0.0.jar"
-hash = "257383708879d0e59f64f8947814a947d56deb6d4135b73c643461f1cf4e3e3a"
+hash = "c853706b3dcbfbf6f9f1d9decc2aeaf8b138ee60e833b995ce9e0df1574aa180"
 
 [[files]]
 file = "mods/ChenjiKorean-1.0.0.jar"
@@ -124,7 +124,7 @@ metafile = true
 
 [[files]]
 file = "mods/chenjieconomy-0.7.4.jar"
-hash = "a66d42219c391f09bf1a9fcf367f4978a921a4c74019dc11f56982e98dbee7cc"
+hash = "c102bb9d2f991d5192c5ee73d2ad90b642cbc0b4d9ecf791d2898f4cd8d66c13"
 
 [[files]]
 file = "mods/citadel.pw.toml"
@@ -596,11 +596,6 @@ metafile = true
 [[files]]
 file = "mods/undead-party.pw.toml"
 hash = "f98d7a81d3772f2efc207d9f4ce7a4bf9c54824c52be3a23ea5fada37913ee23"
-metafile = true
-
-[[files]]
-file = "mods/vettura.pw.toml"
-hash = "977bcd8f75377bae9bfa2335fd3f1e61b9f2051e6d78923e19bd6de75bcb2963"
 metafile = true
 
 [[files]]
