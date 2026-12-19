@@ -45,8 +45,8 @@ file = "mods/ChenjiMob-1.0.0.jar"
 hash = "2509301361effe708b82aba0f5102687886a4b6cdb1527332f7a17e2c090755b"
 
 [[files]]
-file = "mods/ChenjiTabs-1.0.0.jar"
-hash = "35fe12df7455b15d41f84eb3af453e1da20e2206a7dceb47b57d269d18f52628"
+file = "mods/ChenjiTabs-1.0.1.jar"
+hash = "6d82ad635ac092b371840a75810c319267b4ab1e893124e2a1249b92ae6d2acb"
 
 [[files]]
 file = "mods/ChenjiWeapons-1.0.0.jar"
@@ -124,7 +124,7 @@ metafile = true
 
 [[files]]
 file = "mods/chenjieconomy-0.7.4.jar"
-hash = "7be83cc4dd7b928cf3f17e304c03892f0b4cb5d836e8ded540e09d9d7b41cc26"
+hash = "d73ad547e65e1a6cee0f7c10620c02d948c927139faae43a88f542f9a1a28b82"
 
 [[files]]
 file = "mods/citadel.pw.toml"
