@@ -124,7 +124,7 @@ metafile = true
 
 [[files]]
 file = "mods/chenjieconomy-0.7.4.jar"
-hash = "997f459f1a719acb17d4aa4e28f684519000eb30028df92ad83e00fc07ff9b5b"
+hash = "9ee9d5360b49335e98ff8d92b7cafd83a147c2290648fbcee54ce6b473f7afd6"
 
 [[files]]
 file = "mods/citadel.pw.toml"
@@ -388,6 +388,11 @@ metafile = true
 [[files]]
 file = "mods/lionfish-api.pw.toml"
 hash = "492895b9b82fd1fb227ff969b6656c2b34e6aea80040e8b1e0abf494b7def9b6"
+metafile = true
+
+[[files]]
+file = "mods/living-horizons.pw.toml"
+hash = "0d13349a9006bc11f2896213bb4e1b016a12fb5d6d4e2ce9abcc5442dc2dbe67"
 metafile = true
 
 [[files]]
