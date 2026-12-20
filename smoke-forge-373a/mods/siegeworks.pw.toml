@@ -1,0 +1,13 @@
+name = "siegeworks"
+filename = "siegeworks-9501503.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "019a785af9e0a17daab29aab1aecc68c463127ef"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9501503
+project-id = 1713906

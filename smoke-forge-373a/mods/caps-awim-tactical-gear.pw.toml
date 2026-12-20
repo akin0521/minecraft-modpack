@@ -1,0 +1,13 @@
+name = "caps-awim-tactical-gear"
+filename = "caps-awim-tactical-gear-9839907.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a8ccc189a8956b25f3628ee480d06e908c2b8e73"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9839907
+project-id = 1398854

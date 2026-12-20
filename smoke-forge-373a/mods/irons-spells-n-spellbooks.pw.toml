@@ -1,0 +1,13 @@
+name = "irons-spells-n-spellbooks"
+filename = "irons-spells-n-spellbooks-9702213.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7b41fc23ef37f9fa6f1ba747e5d24dae8ac4c3ed"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9702213
+project-id = 855414

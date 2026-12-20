@@ -1,0 +1,13 @@
+name = "Living Horizons"
+filename = "livinghorizons-forge-1.14.3-1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "789cd055d0c42b2f2024cfb05687212e75e64308"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10021010
+project-id = 1770037

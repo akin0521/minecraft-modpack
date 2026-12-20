@@ -1,0 +1,13 @@
+name = "fire-flight"
+filename = "fire-flight-10047798.jar"
+side = "both"
+
+[download]
+url = "https://www.cursemaven.com/curse/maven/fire-flight-1715576/10047798/fire-flight-1715576-10047798.jar"
+hash-format = "sha1"
+hash = "31a7591731d67c894f44b0d6bbace1fe7a8fd6d7"
+
+[update]
+[update.curseforge]
+file-id = 10047798
+project-id = 1715576
