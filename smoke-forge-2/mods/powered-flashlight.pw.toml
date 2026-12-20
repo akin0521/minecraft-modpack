@@ -1,0 +1,13 @@
+name = "Powered Flashlight"
+filename = "powered_flashlight-forge-1.20.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cidr24jQ/versions/1tpZnh9i/powered_flashlight-forge-1.20.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "c1b64ff882b1b2f4f555874fed496620ca4d67093fa6eb447046499f0d0edc80a413d55d98b6e131bf1bc54aad1fe789e7fdd87cae3c319b2b2e7276b7ee9edc"
+
+[update]
+[update.modrinth]
+mod-id = "cidr24jQ"
+version = "1tpZnh9i"
