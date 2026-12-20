@@ -124,7 +124,7 @@ metafile = true
 
 [[files]]
 file = "mods/chenjieconomy-0.7.4.jar"
-hash = "307607a08c74b04a90b159a2d1f1fcc07cd34e3c843cf6a71b2dfc01cf6dc458"
+hash = "c2d997e79184f0193ee6151ea153d213fbddf15d284ee994930b1521eac4f287"
 
 [[files]]
 file = "mods/citadel.pw.toml"
@@ -456,6 +456,11 @@ metafile = true
 [[files]]
 file = "mods/polymorph.pw.toml"
 hash = "4ab869d8784f4ac318b5c92fa3d9e65f997352b8b57f34b409ca6f171637f0fe"
+metafile = true
+
+[[files]]
+file = "mods/powered-flashlight.pw.toml"
+hash = "7f19f5b1962d2e440ab0396f0d068718cc55c76bff194247c3aaddb962402862"
 metafile = true
 
 [[files]]
