@@ -124,7 +124,7 @@ metafile = true
 
 [[files]]
 file = "mods/chenjieconomy-0.7.4.jar"
-hash = "a80b194de54f5e10822ccf9ffeb052210f7d01be24d7322917d3009d1b578847"
+hash = "85dce50018c7b6e28b6a74529776fab66af82f03f546688ecf50eadee793b0f4"
 
 [[files]]
 file = "mods/citadel.pw.toml"
