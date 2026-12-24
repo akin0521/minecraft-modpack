@@ -1,0 +1,13 @@
+name = "DecorationX: Christmas"
+filename = "decorationx_christmas-1.3.0+forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7COzXwtc/versions/SqKfJsN7/decorationx_christmas-1.3.0%2Bforge-1.20.1.jar"
+hash-format = "sha512"
+hash = "c16228aa13a4b0e01fa2ebc65ea4c01f75436e9a8f3bc31fd08a301f1618206db5675f5dc9f65d8ff04f8514f8b315d63e20eb0a99d1d2e9319085e465f18d76"
+
+[update]
+[update.modrinth]
+mod-id = "7COzXwtc"
+version = "SqKfJsN7"
