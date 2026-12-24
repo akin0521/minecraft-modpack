@@ -1,12 +1,12 @@
 name = "Cheonji"
 author = "yungyeom"
-version = "1.0.24"
+version = "1.0.25"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "5764794459f8ac164e5389d6a5960dd21ef195954889374c34f58531cfb0ca80"
+hash = "91919e075d50a413ed734e9caca56d64f62d64923e7653adc6f0aaf31fe458ce"
 
 [versions]
 forge = "47.4.10"
