@@ -33,8 +33,8 @@ file = "mods/ChenjiItem-1.0.0.jar"
 hash = "c853706b3dcbfbf6f9f1d9decc2aeaf8b138ee60e833b995ce9e0df1574aa180"
 
 [[files]]
-file = "mods/ChenjiKorean-1.0.0.jar"
-hash = "17872a4d9cf7707783a880aea1a999700686c0c1dfc1a99d62e80e3efdd89faf"
+file = "mods/ChenjiKorean-1.0.1.jar"
+hash = "3a377ac97e2493dc740669c03fe98b98803483459e04c83d529278e2acf3cf20"
 
 [[files]]
 file = "mods/ChenjiMagic-1.0.0.jar"
@@ -124,7 +124,7 @@ metafile = true
 
 [[files]]
 file = "mods/chenjieconomy-0.7.4.jar"
-hash = "26539ecc7b165e2b1a2baa0d3d38ce7131c6cc9c5eb63974b50d7a35f98832e0"
+hash = "8c330bca09edd1df40939fa200cbca2a581082f97e6c1744e5d31dd87b2712d0"
 
 [[files]]
 file = "mods/citadel.pw.toml"
@@ -196,6 +196,11 @@ hash = "c13a9000148ee786906c815c6218fad32497e9b71853614d78a8ebff5077af76"
 metafile = true
 
 [[files]]
+file = "mods/create-wrapped.pw.toml"
+hash = "29074bf2f09022b294ba4a038eef2bf9c287d8c0a1625c315a3c66832e3b4f80"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "fb5c251cf4997fa65ca043bab7c9ecbd02e108031584a3e26276b77d212de23c"
 metafile = true
@@ -223,6 +228,11 @@ metafile = true
 [[files]]
 file = "mods/daffasarsenal.pw.toml"
 hash = "33c6796e0063ddc705c8032546dafa2fd46753ceeaba6e9cde56612ffc72cc63"
+metafile = true
+
+[[files]]
+file = "mods/decorationx-christmas.pw.toml"
+hash = "e7261da24d53a384af5b4495a62c6c8c020e1b05ed596cd58e29e420b39dec4b"
 metafile = true
 
 [[files]]
@@ -408,6 +418,11 @@ metafile = true
 [[files]]
 file = "mods/macaws-furniture.pw.toml"
 hash = "976e9c737f3dd39812d87bc8dd8082197a77aeb5e08f5082d22643ac36f46a4f"
+metafile = true
+
+[[files]]
+file = "mods/macaws-holidays.pw.toml"
+hash = "89b70edc735520b663c44075cd43df5a9a15c6fe90c0fba383b5507c5247366e"
 metafile = true
 
 [[files]]
