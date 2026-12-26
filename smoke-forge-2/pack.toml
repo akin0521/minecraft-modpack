@@ -1,12 +1,12 @@
 name = "천지 마크섭"
 author = "yungyeom"
-version = "1.0.149"
+version = "1.0.150"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "1c6ef0790f67440e1cc20a0236e123041efe97835308a08388d18b63acffe5c1"
+hash = "0fd3941eec7dc4d71177b780a8bb28a762e3369da4613879ee983938e9793c57"
 
 [versions]
 forge = "47.4.10"
