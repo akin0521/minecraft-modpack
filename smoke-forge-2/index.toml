@@ -21,8 +21,8 @@ file = "licenses/chenjichat/SHA256SUMS"
 hash = "d8b7cd1a4e3099b8d24f62dc16462c432a55d0be134258880a38b5d59f58f638"
 
 [[files]]
-file = "mods/ChenjiArms-1.0.0.jar"
-hash = "555e67af2df81b62a99939bd23bb8ce74fd52edce89be4c10878f69fd1166ac8"
+file = "mods/ChenjiArms-1.0.1.jar"
+hash = "3970361ddb473476055bb902c1dde65e44e17f59b6a58ae582ea11c2b1ccf451"
 
 [[files]]
 file = "mods/ChenjiBiome-1.0.0.jar"
