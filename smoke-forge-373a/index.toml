@@ -9,6 +9,10 @@ file = "config/improvedmobs/client.toml"
 hash = "491db9a7ea3b2d14cb444da26d3894394f9ee0e2198cbc72684eb57103259c1b"
 
 [[files]]
+file = "config/modernfix-mixins.properties"
+hash = "ca92e91a2d856d42e4a5b1ba1900fbed0e942bcbeddd75c0195a2375ade75695"
+
+[[files]]
 file = "licenses/chenjichat/ChenjiChat-1.2.2-chenji.4-sources.zip"
 hash = "dba9bba947bd82a6744bfb73256804b788f03189ab98d40f973a38a3276209c4"
 
@@ -47,6 +51,10 @@ hash = "555464035b9daa7e99b947e23eca1ad15ae4b7349fe76117762c6f6027abf815"
 [[files]]
 file = "mods/ChenjiMob-1.0.0.jar"
 hash = "2509301361effe708b82aba0f5102687886a4b6cdb1527332f7a17e2c090755b"
+
+[[files]]
+file = "mods/ChenjiSmooth-1.1.0-82b1dc1.jar"
+hash = "c52ccfd4f13c87361e658808e9942747f51a3b36f6478a7c1392e4db0779b3cc"
 
 [[files]]
 file = "mods/ChenjiTabs-1.0.2.jar"
@@ -128,11 +136,11 @@ metafile = true
 
 [[files]]
 file = "mods/chenjieconomy-0.7.4.jar"
-hash = "73064651d37064d3ff01eae7c087679a2c01f895cf530cf9e007c3549458a5a9"
+hash = "8a2da6fe0e9e53f8b606b4c28abcab4632de2c3f9998b91dd9607c6f66f61ef7"
 
 [[files]]
-file = "mods/chenjiguns-1.2.0.jar"
-hash = "8110b5ecedcef7e05bdc9979c6207abdddbbbd4b71bd2601015103b6557143fa"
+file = "mods/chenjiguns-1.3.0.jar"
+hash = "04d4bb2491c9ff374d110b3c547ca62bb456244f58144968d9bd4c7198212a05"
 
 [[files]]
 file = "mods/citadel.pw.toml"
