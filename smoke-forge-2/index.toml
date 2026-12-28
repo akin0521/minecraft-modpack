@@ -41,8 +41,8 @@ file = "mods/ChenjiItem-1.0.0.jar"
 hash = "c853706b3dcbfbf6f9f1d9decc2aeaf8b138ee60e833b995ce9e0df1574aa180"
 
 [[files]]
-file = "mods/ChenjiKorean-1.0.1.jar"
-hash = "3a377ac97e2493dc740669c03fe98b98803483459e04c83d529278e2acf3cf20"
+file = "mods/ChenjiKorean-1.0.2.jar"
+hash = "4527e61bba74584d1163f2bee341d86cd3c5d7b25b989a4058c588490e7fe477"
 
 [[files]]
 file = "mods/ChenjiMagic-1.0.0.jar"
@@ -136,7 +136,7 @@ metafile = true
 
 [[files]]
 file = "mods/chenjieconomy-0.7.4.jar"
-hash = "9f0a034bf8681eeb7e3f9ac74749bcb88bd4a2dbf0349454ff6f91b794aed576"
+hash = "43b9c844781a36a0f72f0dcb4fbace6d198d97ef07f14a31d2ccd896f2dc4975"
 
 [[files]]
 file = "mods/chenjiguns-1.3.0.jar"
