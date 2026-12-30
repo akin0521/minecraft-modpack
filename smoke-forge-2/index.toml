@@ -136,11 +136,15 @@ metafile = true
 
 [[files]]
 file = "mods/chenjieconomy-0.7.4.jar"
-hash = "bad85b309e84dab3487b8104a486dd9e6432540f667d8655f13597722a9ec818"
+hash = "716184ed62419d70b756821294ae4a20cddf007ddb7aa9f739ba48a8c79a9545"
 
 [[files]]
 file = "mods/chenjiguns-1.3.0.jar"
 hash = "04d4bb2491c9ff374d110b3c547ca62bb456244f58144968d9bd4c7198212a05"
+
+[[files]]
+file = "mods/chenjiguns-1.4.0.jar"
+hash = "bcc7a6eab08742c958672030205bc5be5895ca31153fe740a020bc2e5e55f5cc"
 
 [[files]]
 file = "mods/citadel.pw.toml"
