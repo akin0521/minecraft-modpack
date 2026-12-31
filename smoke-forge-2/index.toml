@@ -136,11 +136,7 @@ metafile = true
 
 [[files]]
 file = "mods/chenjieconomy-0.7.4.jar"
-hash = "4292493c4c7fc918bf93c45bde97399317e0bc02fdf64a72f61af57bc6ece4c4"
-
-[[files]]
-file = "mods/chenjiguns-1.3.0.jar"
-hash = "04d4bb2491c9ff374d110b3c547ca62bb456244f58144968d9bd4c7198212a05"
+hash = "5e1566db67e0131b78a60629bf9b8089f8802afe1d1170121b513177ba106ab6"
 
 [[files]]
 file = "mods/chenjiguns-1.5.0.jar"
