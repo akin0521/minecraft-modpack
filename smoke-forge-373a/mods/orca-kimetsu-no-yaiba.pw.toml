@@ -1,0 +1,13 @@
+name = "Kimetsu no Yaiba (Demon Slayer)"
+filename = "KimetsunoYaiba-ver3-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/N49iwS4X/versions/ANPI0D2b/KimetsunoYaiba-ver3-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "e3507ff2798746268628e2b217be3cc34af3bbf3b96fe2dcb3438cf08e50df0229085f010adc719bec8eb18f09201a4b57a256798d354f5dc2c702d1bfa77662"
+
+[update]
+[update.modrinth]
+mod-id = "N49iwS4X"
+version = "ANPI0D2b"

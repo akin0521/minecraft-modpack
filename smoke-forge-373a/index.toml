@@ -25,8 +25,8 @@ file = "licenses/chenjichat/SHA256SUMS"
 hash = "d8b7cd1a4e3099b8d24f62dc16462c432a55d0be134258880a38b5d59f58f638"
 
 [[files]]
-file = "mods/ChenjiArms-1.0.1.jar"
-hash = "3970361ddb473476055bb902c1dde65e44e17f59b6a58ae582ea11c2b1ccf451"
+file = "mods/ChenjiArms-1.3.0.jar"
+hash = "24ed3796e6d67df921a122ad28ab13314a06179bb13d07e54d7dc507e0a3cb1c"
 
 [[files]]
 file = "mods/ChenjiBiome-1.0.0.jar"
@@ -41,8 +41,8 @@ file = "mods/ChenjiItem-1.0.0.jar"
 hash = "c853706b3dcbfbf6f9f1d9decc2aeaf8b138ee60e833b995ce9e0df1574aa180"
 
 [[files]]
-file = "mods/ChenjiKorean-1.0.1.jar"
-hash = "3a377ac97e2493dc740669c03fe98b98803483459e04c83d529278e2acf3cf20"
+file = "mods/ChenjiKorean-1.0.2.jar"
+hash = "4527e61bba74584d1163f2bee341d86cd3c5d7b25b989a4058c588490e7fe477"
 
 [[files]]
 file = "mods/ChenjiMagic-1.0.0.jar"
@@ -101,7 +101,7 @@ metafile = true
 
 [[files]]
 file = "mods/bossesrise.pw.toml"
-hash = "474a7800120e4725a176f0594ba40e7ec6610d03c799c5e997d7c354d7bd00d9"
+hash = "bc3d571d4b3e4be4acb91da241fc4de48897a8ea12ac60f791ceae220edddb53"
 metafile = true
 
 [[files]]
@@ -136,11 +136,11 @@ metafile = true
 
 [[files]]
 file = "mods/chenjieconomy-0.7.4.jar"
-hash = "5f33880cdbc5f696c44bf0f9e3a4fe94245a8f1177c573ba54b37a770cf9e709"
+hash = "6d246f9525157e2d285039ecf3364ed833c3e08bf2fc1c8dc078f774248c12a2"
 
 [[files]]
-file = "mods/chenjiguns-1.3.0.jar"
-hash = "04d4bb2491c9ff374d110b3c547ca62bb456244f58144968d9bd4c7198212a05"
+file = "mods/chenjiguns-1.5.0.jar"
+hash = "f3744f8eb215c024cc46f8dfed8a8d10c33695405466240cff7cffe78b24b800"
 
 [[files]]
 file = "mods/citadel.pw.toml"
@@ -398,7 +398,7 @@ metafile = true
 
 [[files]]
 file = "mods/l-enders-cataclysm.pw.toml"
-hash = "5399b925246b0b486234affc4bd20e99afa316d2613a2444b3dd4392d2832615"
+hash = "878d994639c2ba66249cd371668a3ae77fee841bed32f7296b547a6b08fd5292"
 metafile = true
 
 [[files]]
@@ -472,6 +472,11 @@ metafile = true
 [[files]]
 file = "mods/mutant-monsters.pw.toml"
 hash = "2b8f42e2738eee168da78318c19249f78a546dd3f0a08084afcb7ddacc0144b4"
+metafile = true
+
+[[files]]
+file = "mods/orca-kimetsu-no-yaiba.pw.toml"
+hash = "4969db73c1f95aa762b84b578f6c54a8fae035c9d6028c0fac5f44c4e6554e5d"
 metafile = true
 
 [[files]]
@@ -571,7 +576,7 @@ metafile = true
 
 [[files]]
 file = "mods/survival-instinct.pw.toml"
-hash = "ddfb7bc4d917d1afb1b46a7be6c980a4e7f5bbf07a39b9ed2a19748c877ba7f6"
+hash = "0b3ae01ea3bc9a79cc3e20e57f0d691b925500b577d9ddda00ca8c20eb3e63c6"
 metafile = true
 
 [[files]]
